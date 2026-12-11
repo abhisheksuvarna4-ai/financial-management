@@ -75,6 +75,10 @@ This project demonstrates the ability to:
 - Evaluate liquidity and solvency.
 - Support business decisions using financial information.
 
+- ## Download Excel Workbook
+
+[Download Financial Analysis Workbook](financial-analysis.xlsx)
+
 ---
 
 **Project Category:** Financial Management  
